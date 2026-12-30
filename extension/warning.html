@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Site blocked - SamRev AdBlock Shield</title>
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="warning.css">
+</head>
+<body>
+<main class="wrap">
+  <section class="card warn">
+    <div class="warn-head">
+      <div class="shield-ring">
+        <img src="icons/logo.png" alt="SamRev AdBlock Shield logo" width="58" height="58">
+      </div>
+      <button class="theme-switch" id="themeToggle" aria-label="Toggle Dark or Light theme">
+        <span data-theme-label>Dark</span>
+        <span class="track"><span class="thumb">
+          <svg class="moon" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg>
+          <svg class="sun" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><circle cx="12" cy="12" r="4" fill="currentColor" stroke="none"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.5 4.5l2 2M17.5 17.5l2 2M19.5 4.5l-2 2M6.5 17.5l-2 2"/></svg>
+        </span></span>
+      </button>
+    </div>
+
+    <h1 id="warnTitle">This site was blocked</h1>
+    <p id="warnText">SamRev AdBlock Shield stopped this page before it loaded because the domain is listed as a malicious or scam site. The check happened locally in your browser; nothing was sent anywhere.</p>
+
+    <div class="meta">
+      <div><b>Domain</b><span id="metaDomain">-</span></div>
+      <div><b>Category</b><span id="metaCategory">-</span></div>
+      <div><b>Source list</b><span id="metaSource">-</span></div>
+      <div><b>Action</b><span id="metaAction">Navigation blocked</span></div>
+    </div>
+    <div class="target-url" id="targetUrl" title="Blocked URL"></div>
+    <div class="form-error" id="warnError" role="alert"></div>
+
+    <button class="btn-primary" id="goBackBtn">Go back safely</button>
+    <button class="btn-ghost" id="copyBtn">Copy details for a false-positive report</button>
+    <button class="btn-ghost danger" id="proceedStep1Btn">I understand the risk, continue anyway</button>
+
+    <div id="proceedBox" hidden>
+      <p><b>Session-only allow.</b> Continuing lets this domain load for this browser session only. The warning returns next session, and you can remove the allow anytime in the dashboard Sites tab. If you did not expect this site, go back instead.</p>
+      <label class="confirm-check">
+        <input type="checkbox" id="riskCheck">
+        <span>I understand this site may be malicious and I want to open it anyway.</span>
+      </label>
+      <button class="btn-danger" id="proceedStep2Btn" disabled>Continue to the site</button>
+      <button class="btn-ghost" id="proceedCancelBtn">Cancel</button>
+    </div>
+
+    <div class="footnote">
+      Think this is a false positive? Copy the details above and keep them locally, or
+      <a href="#" id="dashboardSitesLink">allowlist the site permanently in the dashboard</a>
+      only if you fully trust it. Permanent allowlisting disables the shield on that site.
+    </div>
+  </section>
+</main>
+<script type="module" src="warning.js"></script>
+</body>
+</html>

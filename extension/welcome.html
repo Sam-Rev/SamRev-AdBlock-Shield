@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome - SamRev AdBlock Shield</title>
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="welcome.css">
+</head>
+<body>
+<main class="wrap">
+  <section class="card welcome">
+    <div class="welcome-head">
+      <div class="shield-ring" aria-hidden="true">
+        <img src="icons/logo.png" alt="" width="64" height="64">
+      </div>
+      <div>
+        <h1>SamRev AdBlock Shield is on</h1>
+        <p class="sub">Ads, trackers, popups, miners, cookie banners and malicious sites are blocked locally in your browser. No account, no telemetry, nothing about your browsing leaves this device.</p>
+      </div>
+      <button class="theme-switch" id="themeToggle" aria-label="Toggle Dark or Light theme">
+        <span data-theme-label>Dark</span>
+        <span class="track"><span class="thumb">
+          <svg class="moon" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg>
+          <svg class="sun" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><circle cx="12" cy="12" r="4" fill="currentColor" stroke="none"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.5 4.5l2 2M17.5 17.5l2 2M19.5 4.5l-2 2M6.5 17.5l-2 2"/></svg>
+        </span></span>
+      </button>
+    </div>
+
+    <div class="mode-grid">
+      <article class="mode-card balanced">
+        <h2><span class="dot" aria-hidden="true"></span>Balanced</h2>
+        <p>The default for every site. Strong blocking of ads, trackers, popups, annoyances and badware, tuned so normal sites keep working. YouTube video ads are cleaned in this mode too.</p>
+      </article>
+      <article class="mode-card max">
+        <h2><span class="dot" aria-hidden="true"></span>Max Shield</h2>
+        <p>Strict mode for ad-heavy sites: extra network, cosmetic, annoyance and anti-adblock scriptlet rules. Set it per site from the popup; it can break some sites, and switching back fixes them.</p>
+      </article>
+      <article class="mode-card paused">
+        <h2><span class="dot" aria-hidden="true"></span>Paused</h2>
+        <p>Turns the shield off for one site only, for example a site you want to support or one that breaks. Everything else stays protected.</p>
+      </article>
+    </div>
+
+    <div class="tips">
+      <div class="tip"><b>Site looks broken?</b><span>Open the popup, switch that site to Balanced or Paused, and reload. You can also hide any leftover element yourself with the Element picker.</span></div>
+      <div class="tip"><b>Warning page?</b><span>A known malicious or miner domain was stopped before it loaded. Go back safely is the right choice unless you fully trust the site.</span></div>
+      <div class="tip"><b>Your data</b><span>Settings, custom rules and statistics live only in this browser profile. Export them any time from the dashboard; statistics are never exported or sent anywhere.</span></div>
+    </div>
+
+    <div class="actions">
+      <button class="btn-primary" id="getStartedBtn">Open the dashboard</button>
+      <button class="btn-ghost" id="closeBtn">Start browsing</button>
+    </div>
+    <p class="fine">Honest limit: no blocker stops 100% of ads. First-party and server-side ads can still appear, and sites change often. When something slips through or breaks, the popup modes and picker are your fix.</p>
+  </section>
+  <footer>SamRev AdBlock Shield 1.0.0 - local-first, no account, no telemetry.</footer>
+</main>
+<script type="module" src="welcome.js"></script>
+</body>
+</html>
