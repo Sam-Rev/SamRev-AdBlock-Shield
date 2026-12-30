@@ -1,0 +1,330 @@
+{
+  "generated": "2026-12-30",
+  "note": "Pinned list snapshots. Phase 1 lists pinned 2026-12-29; Fanboy Annoyance/Social and EasyList Cookie pinned 2026-12-30 (CC BY 3.0). Peter Lowe and URLhaus intentionally not used (Phase 0 license audit).",
+  "lists": [
+    {
+      "name": "EasyList",
+      "category": "ads",
+      "license": "GPL-3.0 or CC BY-SA 3.0",
+      "purpose": "Ads",
+      "downloadDate": "2026-12-30",
+      "files": [
+        {
+          "file": "easylist.txt",
+          "url": "https://easylist-downloads.adblockplus.org/easylist.txt",
+          "bytes": 2272037,
+          "sha256": "4e964198a1de94969dddf56159c40d7bffb6306f4e06d0eb3a09777576c1ffb7",
+          "title": "EasyList",
+          "version": "202612300312",
+          "lastModified": "30 Dec 2026 03:12 UTC"
+        }
+      ]
+    },
+    {
+      "name": "EasyPrivacy",
+      "category": "trackers",
+      "license": "GPL-3.0 or CC BY-SA 3.0",
+      "purpose": "Trackers",
+      "downloadDate": "2026-12-30",
+      "files": [
+        {
+          "file": "easyprivacy.txt",
+          "url": "https://easylist-downloads.adblockplus.org/easyprivacy.txt",
+          "bytes": 1460249,
+          "sha256": "d7bed0ae036badc8706fe016225b8dbd205f0941ab5415d4a6209e0c7693f078",
+          "title": "EasyPrivacy",
+          "version": "202612300321",
+          "lastModified": "30 Dec 2026 03:21 UTC"
+        }
+      ]
+    },
+    {
+      "name": "uBlock filters",
+      "category": "ads",
+      "license": "GPL-3.0-or-later",
+      "purpose": "Ads, anti-adblock and site fixes (main file plus its !#include subfiles)",
+      "downloadDate": "2026-12-30",
+      "files": [
+        {
+          "file": "ublock-filters.txt",
+          "url": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters.txt",
+          "bytes": 454904,
+          "sha256": "1b978b4e4e5ab64042957560aef6b250d6582aa3016ca2c4add553f24a78dd38",
+          "title": "uBlock filters",
+          "version": null,
+          "lastModified": "%timestamp%"
+        },
+        {
+          "file": "ublock-filters-general.txt",
+          "url": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters-general.txt",
+          "bytes": 714211,
+          "sha256": "d78594fd2182eb1b7f6a43f5e7133ac33015a4c423df3ef66afc1278b3d3b491",
+          "title": null,
+          "version": null,
+          "lastModified": null
+        },
+        {
+          "file": "ublock-filters-2020.txt",
+          "url": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters-2020.txt",
+          "bytes": 130313,
+          "sha256": "c641b8db2e013b4756aaf864e3e082ab89086bc7e09b4f44dc8004c0f1e7f9da",
+          "title": "uBlock filters (2020)",
+          "version": null,
+          "lastModified": "%timestamp%"
+        },
+        {
+          "file": "ublock-filters-2021.txt",
+          "url": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters-2021.txt",
+          "bytes": 159691,
+          "sha256": "606663269f2f09cad2b4f065284384666b1da200d545460130b868184c9d4da1",
+          "title": "uBlock filters (2021)",
+          "version": null,
+          "lastModified": "%timestamp%"
+        },
+        {
+          "file": "ublock-filters-2022.txt",
+          "url": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters-2022.txt",
+          "bytes": 151804,
+          "sha256": "8844320322df8aca0789e39e73e6c6c6fa509217208e3e48e0a3d7d0aceffdef",
+          "title": "uBlock filters (2022)",
+          "version": null,
+          "lastModified": "%timestamp%"
+        },
+        {
+          "file": "ublock-filters-2023.txt",
+          "url": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters-2023.txt",
+          "bytes": 215213,
+          "sha256": "a31b18e8db4afe0d2dd69d5a7499c13fb99a13a91fccd51ca11a3a02e4639a7e",
+          "title": "uBlock filters (2023)",
+          "version": null,
+          "lastModified": "%timestamp%"
+        },
+        {
+          "file": "ublock-filters-2024.txt",
+          "url": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters-2024.txt",
+          "bytes": 230296,
+          "sha256": "428b109c3f4b6271de1aa533d81e1d26305534535520bae9fa753a44d853a394",
+          "title": "uBlock filters (2024)",
+          "version": null,
+          "lastModified": "%timestamp%"
+        },
+        {
+          "file": "ublock-filters-2025.txt",
+          "url": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters-2025.txt",
+          "bytes": 170918,
+          "sha256": "5d02d4f006142ef44bf051de457499eb807a63e51b1789cd9df3aed8dd2dee2e",
+          "title": "uBlock filters (2025)",
+          "version": null,
+          "lastModified": "%timestamp%"
+        },
+        {
+          "file": "ublock-filters-2026.txt",
+          "url": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters-2026.txt",
+          "bytes": 129059,
+          "sha256": "0bab761d41ead0bf6ecf043c687883ee4ac1a65a356ca4dcaee054f1c0af13f0",
+          "title": "uBlock filters (2026)",
+          "version": null,
+          "lastModified": "%timestamp%"
+        },
+        {
+          "file": "ublock-filters-2027.txt",
+          "url": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters-2027.txt",
+          "bytes": 292,
+          "sha256": "cf175592f65321bf618d07d75fd4f37508ae4ab06c71526cc3532a03da640094",
+          "title": "uBlock filters (2027)",
+          "version": null,
+          "lastModified": "%timestamp%"
+        },
+        {
+          "file": "ublock-ubo-link-shorteners.txt",
+          "url": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/ubo-link-shorteners.txt",
+          "bytes": 128323,
+          "sha256": "6861af8d9f6788f220439d1d72e899708c0acc98a24c23e88276c8450ed3b07b",
+          "title": "uBlock filters – Link shorteners",
+          "version": null,
+          "lastModified": "%timestamp%"
+        },
+        {
+          "file": "ublock-filters-mobile.txt",
+          "url": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters-mobile.txt",
+          "bytes": 20903,
+          "sha256": "d47b240a3305d4ff5d401dbe13297cac4500cb60c4758b46e33cc118e6cbe81e",
+          "title": "uBlock filters – Mobile",
+          "version": null,
+          "lastModified": "%timestamp%"
+        }
+      ]
+    },
+    {
+      "name": "uBlock filters - Privacy",
+      "category": "trackers",
+      "license": "GPL-3.0-or-later",
+      "purpose": "Trackers and privacy (its resource-abuse include is compiled as its own list)",
+      "downloadDate": "2026-12-30",
+      "files": [
+        {
+          "file": "ublock-privacy.txt",
+          "url": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/privacy.txt",
+          "bytes": 186736,
+          "sha256": "2122ca8973ea8fc53008ff0a2055a7fe01d477dedd328ea3fa7e73d15d03066c",
+          "title": "uBlock filters – Privacy",
+          "version": null,
+          "lastModified": "%timestamp%"
+        }
+      ]
+    },
+    {
+      "name": "uBlock filters - Unbreak",
+      "category": "fixes",
+      "license": "GPL-3.0-or-later",
+      "purpose": "Site-breakage fixes and badfilters",
+      "downloadDate": "2026-12-30",
+      "files": [
+        {
+          "file": "ublock-unbreak.txt",
+          "url": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/unbreak.txt",
+          "bytes": 282737,
+          "sha256": "93e9c8b3d76f4b4ced68c62159464e00a9088ba1689f8932c0b09f9da5f76e75",
+          "title": "uBlock filters – Unbreak",
+          "version": null,
+          "lastModified": "%timestamp%"
+        }
+      ]
+    },
+    {
+      "name": "uBlock filters - Quick fixes",
+      "category": "ads",
+      "license": "GPL-3.0-or-later",
+      "purpose": "Immediate temporary fixes",
+      "downloadDate": "2026-12-30",
+      "files": [
+        {
+          "file": "ublock-quick-fixes.txt",
+          "url": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/quick-fixes.txt",
+          "bytes": 91644,
+          "sha256": "27009a002c5f7c3cba82a0bafe5512bc5ccb74625b4ba56bab4c6507cd7537c4",
+          "title": "uBlock₀ filters – Quick fixes",
+          "version": null,
+          "lastModified": "%timestamp%"
+        }
+      ]
+    },
+    {
+      "name": "uBlock filters - Badware risks",
+      "category": "malicious",
+      "license": "GPL-3.0-or-later",
+      "purpose": "Malware, scam and fake-download domains",
+      "downloadDate": "2026-12-30",
+      "files": [
+        {
+          "file": "ublock-badware.txt",
+          "url": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/badware.txt",
+          "bytes": 270772,
+          "sha256": "2df06726be408c5f89d8b53a615e33ba26d19d7db92c35367312afa3dbc919fe",
+          "title": "uBlock₀ filters – Badware risks",
+          "version": null,
+          "lastModified": "%timestamp%"
+        }
+      ]
+    },
+    {
+      "name": "uBlock filters - Resource abuse",
+      "category": "miners",
+      "license": "GPL-3.0-or-later",
+      "purpose": "CPU/bandwidth abuse and miner scripts",
+      "downloadDate": "2026-12-30",
+      "files": [
+        {
+          "file": "ublock-resource-abuse.txt",
+          "url": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/resource-abuse.txt",
+          "bytes": 9256,
+          "sha256": "1eb1cad657f4dea835f2ccbfaefeaf780b3b3bd218c271e12435fed3fe1a7d64",
+          "title": "uBlock filters – Resource abuse",
+          "version": null,
+          "lastModified": "%timestamp%"
+        }
+      ]
+    },
+    {
+      "name": "NoCoin",
+      "category": "miners",
+      "license": "MIT",
+      "purpose": "Crypto miners (main file plus uBlock include)",
+      "downloadDate": "2026-12-30",
+      "files": [
+        {
+          "file": "nocoin.txt",
+          "url": "https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/nocoin.txt",
+          "bytes": 15922,
+          "sha256": "72fd0dda718ffcfd8fab8b416290c7feb8bd65efe060b17d30265a57cb51a649",
+          "title": "NoCoin Filter List",
+          "version": "228",
+          "lastModified": "20 May 2026"
+        },
+        {
+          "file": "nocoin-ublock.txt",
+          "url": "https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/nocoin-ublock.txt",
+          "bytes": 459,
+          "sha256": "d9fc49a4279fb36348f3cdb7a8efa3aa7705d9dda7645ef5989d631cad19b202",
+          "title": null,
+          "version": null,
+          "lastModified": null
+        }
+      ]
+    },
+    {
+      "name": "Fanboy Annoyance",
+      "category": "annoyances",
+      "license": "CC BY 3.0",
+      "purpose": "Cookie banners, newsletter/notification/app-install popups, social widgets",
+      "downloadDate": "2026-12-30",
+      "files": [
+        {
+          "file": "fanboy-annoyance.txt",
+          "url": "https://easylist-downloads.adblockplus.org/fanboy-annoyance.txt",
+          "bytes": 1767945,
+          "sha256": "4ed5d39e732cac1a68b4c397a776373d3a18585068b8bb3c3defc9276b6f9afe",
+          "title": "Fanboy's Annoyance List",
+          "version": "202612300322",
+          "lastModified": "30 Dec 2026 03:22 UTC"
+        }
+      ]
+    },
+    {
+      "name": "Fanboy Social",
+      "category": "annoyances",
+      "license": "CC BY 3.0",
+      "purpose": "Social media widgets and share buttons (Max-leaning)",
+      "downloadDate": "2026-12-30",
+      "files": [
+        {
+          "file": "fanboy-social.txt",
+          "url": "https://easylist-downloads.adblockplus.org/fanboy-social.txt",
+          "bytes": 408143,
+          "sha256": "1ba50080953704c606312cfdb98df49662d3d4b0da863c35fc90a77bf32f049f",
+          "title": "Fanboy's Social Blocking List",
+          "version": "202612300321",
+          "lastModified": "30 Dec 2026 03:21 UTC"
+        }
+      ]
+    },
+    {
+      "name": "EasyList Cookie",
+      "category": "annoyances",
+      "license": "CC BY 3.0",
+      "purpose": "Cookie consent banners (hiding only, never auto-click consent)",
+      "downloadDate": "2026-12-30",
+      "files": [
+        {
+          "file": "easylist-cookie.txt",
+          "url": "https://secure.fanboy.co.nz/fanboy-cookiemonster.txt",
+          "bytes": 914904,
+          "sha256": "bbd02e6159155b4e87ee42f405c122faffb1d037b25e266f2d7dbdeb69d1cbe8",
+          "title": "Easylist Cookie List",
+          "version": null,
+          "lastModified": "2026-12-28 21:35 UTC"
+        }
+      ]
+    }
+  ]
+}
