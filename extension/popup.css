@@ -1,0 +1,55 @@
+body{width:400px}
+.popup{padding:20px;background:linear-gradient(180deg,var(--panel2),var(--panel));min-height:100vh}
+.popup-head{display:flex;align-items:center;gap:12px}
+.head-text{flex:1;min-width:0}
+/* Logo energy ring: a rotating conic arc in the mode color.
+   Balanced lime at calm speed, Max violet faster, Paused orange slow. CSS only. */
+.shield-ring{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;position:relative;flex:none;
+  --ring:var(--lime);--ring-soft:rgba(163,230,53,.5);--spin:3.2s;
+  color:var(--ring);background:radial-gradient(circle,rgba(163,230,53,.16),transparent 70%)}
+.shield-ring::before{content:"";position:absolute;inset:-3px;border-radius:50%;pointer-events:none;
+  background:conic-gradient(from 0deg,transparent 0deg,transparent 150deg,var(--ring) 285deg,#ffffff 328deg,transparent 360deg);
+  -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 4.5px),#000 calc(100% - 4px));
+  mask:radial-gradient(farthest-side,transparent calc(100% - 4.5px),#000 calc(100% - 4px));
+  filter:drop-shadow(0 0 7px var(--ring-soft));
+  animation:energy-spin var(--spin) linear infinite}
+.shield-ring::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--ring-soft);
+  animation:pulse 2.4s ease-out infinite}
+.shield-ring.paused{--ring:#ff8a00;--ring-soft:rgba(255,138,0,.55);--spin:4.8s;
+  background:radial-gradient(circle,rgba(255,138,0,.16),transparent 70%)}
+.shield-ring.max{--ring:var(--violet2);--ring-soft:rgba(139,92,246,.6);--spin:1.6s;
+  background:radial-gradient(circle,rgba(139,92,246,.20),transparent 70%)}
+@keyframes pulse{0%{transform:scale(.82);opacity:.9}100%{transform:scale(1.12);opacity:0}}
+@keyframes energy-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.shield-ring::after,.shield-ring::before{animation:none}}
+.status{font-size:19px;font-weight:800}
+.domain{color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bigcount{margin:18px 0 4px;font-size:44px;font-weight:900;line-height:1}
+.bigcount small{font-size:14px;color:var(--muted);font-weight:600}
+.modes{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:16px 0 8px}
+.modes button{background:var(--inner);color:var(--muted);border:1px solid var(--line);border-radius:999px;
+  padding:10px 4px;font-weight:700;font-size:13px;cursor:pointer;transition:.18s}
+.modes button.active{background:#7c3aed;border-color:#7c3aed;color:#fff}
+.modes button.active.paused-btn{background:#ff8a00;border-color:#ff8a00}
+.modes button:hover{border-color:var(--violet)}
+.modes button:disabled{opacity:.45;cursor:not-allowed}
+.mode-note{color:var(--muted);font-size:12px;min-height:16px}
+.cats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.cat{background:var(--inner);border:1px solid var(--line);border-radius:14px;padding:12px}
+.cat .top{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--muted);font-weight:700;letter-spacing:.06em}
+.cat .num{font-size:22px;font-weight:900;margin:4px 0 8px}
+.bar{height:6px;border-radius:99px;background:var(--track);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:99px;transition:width .6s ease}
+.actions{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:14px}
+.actions button{background:var(--inner);color:var(--text);border:1px solid var(--line);border-radius:999px;
+  padding:10px 4px;font-weight:700;font-size:13px;cursor:pointer}
+.actions button:hover:not(:disabled){border-color:var(--violet);color:var(--violet2)}
+.actions button:disabled{opacity:.45;cursor:not-allowed}
+.footnote{color:var(--muted);font-size:11.5px;margin-top:14px;line-height:1.5}
+.cosmetic-line{color:var(--muted);font-size:12.5px;margin-top:12px}
+.cosmetic-line b{color:var(--violet2)}
+
+/* Phase 5: reserve space so the popup does not shift while counts load */
+.cats{min-height:252px}
+.mode-note{min-height:32px}
+.cosmetic-line{min-height:18px}

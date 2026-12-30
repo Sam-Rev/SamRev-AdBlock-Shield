@@ -1,0 +1,262 @@
+{
+  "generated": "2026-12-30",
+  "budget": {
+    "guaranteedStatic": 30000,
+    "coreCap": 18000,
+    "maxCap": 9500,
+    "combinedCap": 27500,
+    "popupCap": 4000,
+    "popupMaxCap": 1000,
+    "annoyanceCap": 4000,
+    "annoyanceMaxCap": 4000,
+    "paramsCap": 10,
+    "paramsMaxCap": 10
+  },
+  "rulesets": {
+    "core": {
+      "rules": 18000,
+      "ranges": [
+        {
+          "start": 1,
+          "end": 6457,
+          "category": "ads"
+        },
+        {
+          "start": 6458,
+          "end": 7692,
+          "category": "fixes"
+        },
+        {
+          "start": 7693,
+          "end": 8965,
+          "category": "malicious"
+        },
+        {
+          "start": 8966,
+          "end": 9031,
+          "category": "miners"
+        },
+        {
+          "start": 9032,
+          "end": 18000,
+          "category": "trackers"
+        }
+      ]
+    },
+    "max": {
+      "rules": 2413,
+      "ranges": [
+        {
+          "start": 1,
+          "end": 969,
+          "category": "ads"
+        },
+        {
+          "start": 970,
+          "end": 970,
+          "category": "fixes"
+        },
+        {
+          "start": 971,
+          "end": 984,
+          "category": "malicious"
+        },
+        {
+          "start": 985,
+          "end": 1040,
+          "category": "miners"
+        },
+        {
+          "start": 1041,
+          "end": 2413,
+          "category": "trackers"
+        }
+      ]
+    },
+    "popup": {
+      "rules": 108,
+      "ranges": [
+        {
+          "start": 1,
+          "end": 108,
+          "category": "popups"
+        }
+      ]
+    },
+    "popup-max": {
+      "rules": 64,
+      "ranges": [
+        {
+          "start": 1,
+          "end": 64,
+          "category": "popups"
+        }
+      ]
+    },
+    "annoyance": {
+      "rules": 774,
+      "ranges": [
+        {
+          "start": 1,
+          "end": 774,
+          "category": "annoyances"
+        }
+      ]
+    },
+    "annoyance-max": {
+      "rules": 2521,
+      "ranges": [
+        {
+          "start": 1,
+          "end": 2521,
+          "category": "annoyances"
+        }
+      ]
+    },
+    "params": {
+      "rules": 2,
+      "ranges": [
+        {
+          "start": 1,
+          "end": 2,
+          "category": "trackers"
+        }
+      ]
+    },
+    "params-max": {
+      "rules": 9,
+      "ranges": [
+        {
+          "start": 1,
+          "end": 9,
+          "category": "trackers"
+        }
+      ]
+    }
+  },
+  "droppedBeyondBudget": 0,
+  "lists": [
+    {
+      "name": "EasyList",
+      "category": "ads",
+      "license": "GPL-3.0 or CC BY-SA 3.0",
+      "purpose": "Ads",
+      "version": "202612300312",
+      "lastModified": "30 Dec 2026 03:12 UTC",
+      "files": 1,
+      "bytes": 2272037
+    },
+    {
+      "name": "EasyPrivacy",
+      "category": "trackers",
+      "license": "GPL-3.0 or CC BY-SA 3.0",
+      "purpose": "Trackers",
+      "version": "202612300321",
+      "lastModified": "30 Dec 2026 03:21 UTC",
+      "files": 1,
+      "bytes": 1460249
+    },
+    {
+      "name": "uBlock filters",
+      "category": "ads",
+      "license": "GPL-3.0-or-later",
+      "purpose": "Ads, anti-adblock and site fixes (main file plus its !#include subfiles)",
+      "version": "pinned 2026-12-30",
+      "lastModified": "%timestamp%",
+      "files": 12,
+      "bytes": 2505927
+    },
+    {
+      "name": "uBlock filters - Privacy",
+      "category": "trackers",
+      "license": "GPL-3.0-or-later",
+      "purpose": "Trackers and privacy (its resource-abuse include is compiled as its own list)",
+      "version": "pinned 2026-12-30",
+      "lastModified": "%timestamp%",
+      "files": 1,
+      "bytes": 186736
+    },
+    {
+      "name": "uBlock filters - Unbreak",
+      "category": "fixes",
+      "license": "GPL-3.0-or-later",
+      "purpose": "Site-breakage fixes and badfilters",
+      "version": "pinned 2026-12-30",
+      "lastModified": "%timestamp%",
+      "files": 1,
+      "bytes": 282737
+    },
+    {
+      "name": "uBlock filters - Quick fixes",
+      "category": "ads",
+      "license": "GPL-3.0-or-later",
+      "purpose": "Immediate temporary fixes",
+      "version": "pinned 2026-12-30",
+      "lastModified": "%timestamp%",
+      "files": 1,
+      "bytes": 91644
+    },
+    {
+      "name": "uBlock filters - Badware risks",
+      "category": "malicious",
+      "license": "GPL-3.0-or-later",
+      "purpose": "Malware, scam and fake-download domains",
+      "version": "pinned 2026-12-30",
+      "lastModified": "%timestamp%",
+      "files": 1,
+      "bytes": 270772
+    },
+    {
+      "name": "uBlock filters - Resource abuse",
+      "category": "miners",
+      "license": "GPL-3.0-or-later",
+      "purpose": "CPU/bandwidth abuse and miner scripts",
+      "version": "pinned 2026-12-30",
+      "lastModified": "%timestamp%",
+      "files": 1,
+      "bytes": 9256
+    },
+    {
+      "name": "NoCoin",
+      "category": "miners",
+      "license": "MIT",
+      "purpose": "Crypto miners (main file plus uBlock include)",
+      "version": "228",
+      "lastModified": "20 May 2026",
+      "files": 2,
+      "bytes": 16381
+    },
+    {
+      "name": "Fanboy Annoyance",
+      "category": "annoyances",
+      "license": "CC BY 3.0",
+      "purpose": "Cookie banners, newsletter/notification/app-install popups, social widgets",
+      "version": "202612300322",
+      "lastModified": "30 Dec 2026 03:22 UTC",
+      "files": 1,
+      "bytes": 1767945
+    },
+    {
+      "name": "Fanboy Social",
+      "category": "annoyances",
+      "license": "CC BY 3.0",
+      "purpose": "Social media widgets and share buttons (Max-leaning)",
+      "version": "202612300321",
+      "lastModified": "30 Dec 2026 03:21 UTC",
+      "files": 1,
+      "bytes": 408143
+    },
+    {
+      "name": "EasyList Cookie",
+      "category": "annoyances",
+      "license": "CC BY 3.0",
+      "purpose": "Cookie consent banners (hiding only, never auto-click consent)",
+      "version": "pinned 2026-12-30",
+      "lastModified": "2026-12-28 21:35 UTC",
+      "files": 1,
+      "bytes": 914904
+    }
+  ],
+  "totalStaticRules": 23891,
+  "reserve": 6109
+}

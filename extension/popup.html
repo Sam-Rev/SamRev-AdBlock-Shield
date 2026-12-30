@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SamRev AdBlock Shield</title>
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<main class="popup">
+  <div class="popup-head">
+    <div class="shield-ring" id="shieldRing">
+      <img src="icons/logo.png" alt="SamRev AdBlock Shield logo" width="52" height="52">
+    </div>
+    <div class="head-text">
+      <div class="status" id="statusText">Protected</div>
+      <div class="domain" id="domainText">Loading...</div>
+    </div>
+    <button class="theme-switch" id="themeToggle" aria-label="Toggle Dark or Light theme">
+      <span data-theme-label>Dark</span>
+      <span class="track"><span class="thumb">
+        <svg class="moon" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg>
+        <svg class="sun" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><circle cx="12" cy="12" r="4" fill="currentColor" stroke="none"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.5 4.5l2 2M17.5 17.5l2 2M19.5 4.5l-2 2M6.5 17.5l-2 2"/></svg>
+      </span></span>
+    </button>
+  </div>
+
+  <div class="bigcount"><span id="blockedCount">0</span> <small>blocked on this page</small></div>
+  <div class="domain" id="totalText">Stored locally only</div>
+
+  <div class="modes" id="modes">
+    <button data-mode="balanced">Balanced</button>
+    <button data-mode="max">Max Shield</button>
+    <button data-mode="paused">Paused</button>
+  </div>
+  <div class="mode-note" id="modeNote"></div>
+
+  <div class="cats" id="cats"></div>
+
+  <div class="cosmetic-line" id="cosmeticLine">Cosmetic Shield loading...</div>
+  <div class="actions">
+    <button id="pickerBtn" title="Click an element to create a permanent hide rule for this site">Element picker</button>
+    <button id="zapperBtn" title="Click an element to hide it for this session only">Zapper</button>
+    <button id="dashboardBtn">Dashboard</button>
+  </div>
+  <div class="footnote" id="footnote">Counts come from matched rules and can undercount. Picker creates a rule; Zapper hides for this session only.</div>
+</main>
+<script type="module" src="popup.js"></script>
+</body>
+</html>
