@@ -1,0 +1,46 @@
+{
+  "name": "samrev-adblock-shield",
+  "version": "1.0.0",
+  "description": "SamRev AdBlock Shield - local-first Manifest V3 ad, tracker, popup and YouTube ad blocker for Brave and Chrome. No account, no telemetry.",
+  "main": "index.js",
+  "scripts": {
+    "build": "node tools/build-phase1.mjs",
+    "test": "node --test tools/rules-compiler/compiler.test.mjs tests/phase2.test.mjs tests/phase3.test.mjs tests/phase4.test.mjs tests/phase5.test.mjs tests/phase6.test.mjs",
+    "test:e2e": "node tests/extension.e2e.mjs",
+    "build:cosmetic": "node tools/build-phase2.mjs",
+    "build:phase3": "node tools/build-phase3.mjs",
+    "build:phase4": "node tools/build-phase4.mjs"
+  },
+  "keywords": [
+    "adblock",
+    "ad-blocker",
+    "brave-extension",
+    "chrome-extension",
+    "manifest-v3",
+    "privacy",
+    "tracker-blocker",
+    "youtube-ads",
+    "popup-blocker",
+    "malware-protection",
+    "cookie-banner",
+    "declarative-net-request",
+    "content-blocker",
+    "anti-tracking",
+    "annoyance-blocker",
+    "element-picker",
+    "local-first",
+    "no-telemetry",
+    "open-source",
+    "javascript"
+  ],
+  "author": "Sam-Rev",
+  "license": "GPL-3.0-or-later",
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  },
+  "homepage": "https://github.com/Sam-Rev/SamRev-AdBlock-Shield",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sam-Rev/SamRev-AdBlock-Shield.git"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "cosmetic": {
+    "news.example.com": [
+      ".ad-banner",
+      ".sponsored-box"
+    ],
+    "blog.example.com": [
+      ".sponsored-box"
+    ],
+    "*": [
+      ".generic-ad-slot"
+    ]
+  },
+  "cosmeticExceptions": {
+    "news.example.com": [
+      ".house-promo"
+    ]
+  }
+}

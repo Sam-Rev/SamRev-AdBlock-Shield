@@ -1,0 +1,35 @@
+[Adblock Plus 2.0]
+! SamRev Phase 0 fixture - representative syntax only, invented example domains
+! Plain host filters (should group into requestDomains)
+||ads.example.net^
+||tracker.example.com^$third-party
+||metrics.example.org^$third-party
+||popunder.example.net^$third-party
+||miner.example.io^
+||ads.example.net^
+! URL pattern filters
+||cdn.example.com/ads/*
+/banner-ad/*
+|https://promo.example.com/click^
+||video.example.com^$subdocument,third-party
+||analytics.example.com/collect$xmlhttprequest,third-party,domain=news.example.com|blog.example.com
+||social.example.com/widget.js$script,domain=~private.example.com
+! Exceptions (allow rules, higher priority)
+@@||cdn.example.com/ads/house-banner.png$image,domain=news.example.com
+@@||tracker.example.com^$third-party,domain=trusted.example.com
+! Important block
+||scam-download.example.net^$important,document
+! Regex filters
+/^https?:\/\/ads[0-9]+\.example\.net\//$third-party
+/^(?!.*trusted).*tracking.*$/$script
+! Cosmetic filters
+news.example.com##.ad-banner
+news.example.com,blog.example.com##.sponsored-box
+##.generic-ad-slot
+news.example.com#@#.house-promo
+example.com##+js(noeval)
+example.com#?#.ad:has-text(Sponsored)
+! Unsupported options (must be reported, not dropped silently)
+||redirect.example.com^$redirect=noopjs
+||params.example.com^$removeparam=utm_source
+||csp.example.com^$csp=script-src 'none'

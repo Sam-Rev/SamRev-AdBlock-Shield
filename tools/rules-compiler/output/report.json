@@ -1,0 +1,40 @@
+{
+  "source": "fixtures/sample-filters.txt",
+  "totalLines": 36,
+  "comments": 10,
+  "networkFilters": 19,
+  "cosmeticFilters": 3,
+  "cosmeticExceptions": 1,
+  "scriptlets": 1,
+  "duplicatesRemoved": 1,
+  "groupedHostFilters": 8,
+  "dnrRules": 12,
+  "unsupported": [
+    {
+      "line": "/^(?!.*trusted).*tracking.*$/$script",
+      "reason": "regex uses lookaround/backreference, RE2 incompatible"
+    },
+    {
+      "line": "example.com##+js(noeval)",
+      "reason": "scriptlet deferred to curated registry (Phase 4)"
+    },
+    {
+      "line": "example.com#?#.ad:has-text(Sponsored)",
+      "reason": "procedural cosmetic filter not supported in Phase 0"
+    },
+    {
+      "line": "||redirect.example.com^$redirect=noopjs",
+      "reason": "option $redirect"
+    },
+    {
+      "line": "||params.example.com^$removeparam=utm_source",
+      "reason": "option $removeparam"
+    },
+    {
+      "line": "||csp.example.com^$csp=script-src 'none'",
+      "reason": "option $csp"
+    }
+  ],
+  "notes": [],
+  "validationErrors": []
+}
