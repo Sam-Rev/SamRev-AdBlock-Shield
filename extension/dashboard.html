@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SamRev AdBlock Shield - Dashboard</title>
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+<div class="wrap">
+  <section class="card dash">
+    <div class="topbar">
+      <div class="brand">
+        <img src="icons/logo.png" alt="SamRev AdBlock Shield logo" width="36" height="36">
+        SamRev AdBlock Shield
+      </div>
+      <nav class="pills" id="dashNav">
+        <button class="active" data-section="overview" aria-pressed="true">Overview</button>
+        <button data-section="protection" aria-pressed="false">Protection</button>
+        <button data-section="lists" aria-pressed="false">Lists</button>
+        <button data-section="sites" aria-pressed="false">Sites</button>
+        <button data-section="rules" aria-pressed="false">Rules</button>
+        <button data-section="settings" aria-pressed="false">Settings</button>
+      </nav>
+      <div class="top-icons">
+        <button class="theme-switch" id="themeToggle" aria-label="Toggle Dark or Light theme">
+          <span data-theme-label>Dark</span>
+          <span class="track"><span class="thumb">
+            <svg class="moon" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg>
+            <svg class="sun" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><circle cx="12" cy="12" r="4" fill="currentColor" stroke="none"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.5 4.5l2 2M17.5 17.5l2 2M19.5 4.5l-2 2M6.5 17.5l-2 2"/></svg>
+          </span></span>
+        </button>
+        <div class="avatar">S</div>
+      </div>
+    </div>
+
+    <div class="title-row">
+      <h2>Shield Protection Overview</h2>
+      <span class="range" id="rulesVersion">Dashboard, Protection and YouTube Shield</span>
+    </div>
+
+    <section id="section-overview">
+      <div class="dash-grid">
+        <div class="panel stat">
+          <div class="label"><span>Total blocked</span><span class="arrow"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3Z"/><path d="M9 12l2 2 4-4"/></svg></span></div>
+          <div class="v" id="statTotal">0</div>
+          <div class="stat-note">Counted locally from matched rules. Can undercount.</div>
+        </div>
+        <div class="panel stat">
+          <div class="label"><span>Active rules</span><span class="arrow"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span></div>
+          <div class="v" id="statRules">-</div>
+          <div class="stat-note" id="statRulesNote">Balanced core ruleset</div>
+        </div>
+        <div class="panel stat">
+          <div class="label"><span>Paused sites</span><span class="arrow"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg></span></div>
+          <div class="v" id="statPaused">0</div>
+          <div class="stat-note">Shield off on these sites only</div>
+        </div>
+        <div class="panel stat">
+          <div class="label"><span>Mode</span><span class="arrow"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8Z"/></svg></span></div>
+          <div class="v mode-v" id="statMode">Balanced</div>
+          <div class="stat-note" id="statModeNote">Global default; per-site modes in Sites</div>
+        </div>
+
+        <div class="panel chart-panel">
+          <h3>Blocked per day (last 14 days)</h3>
+          <div class="day-chart" id="dayChart"></div>
+          <div class="note"><b>Honest stats:</b> totals count matched rules while this unpacked build runs. Cached or service-worker responses can slip past the counter, so treat numbers as a floor, not an exact audit.</div>
+        </div>
+
+        <div class="panel side-panel">
+          <h3>Categories blocked</h3>
+          <div id="categoryRows"></div>
+          <h3 class="budget-title" id="budgetTitle">Rule budget</h3>
+          <div class="budget-bar" id="budgetBar"></div>
+          <div class="budget-legend" id="budgetLegend"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="section-protection" hidden>
+      <div class="protection-grid" id="protectionGrid"></div>
+      <div class="note"><b>How to read this:</b> every layer runs locally in your browser. Counts are bundled rule and dataset sizes, not live traffic. If a site breaks, switch that site to Balanced or Paused in the popup; that is always the fastest fix.</div>
+    </section>
+
+    <section id="section-lists" hidden>
+      <div class="panel">
+        <h3>Filter lists and licenses</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>List</th><th>Purpose</th><th>License</th><th>Version</th><th>Size</th></tr></thead>
+            <tbody id="listsBody"></tbody>
+          </table>
+        </div>
+        <div class="note">Lists are pinned snapshots bundled with the extension. No list is fetched at runtime and no browsing data leaves this browser. Peter Lowe and URLhaus are intentionally not used (license terms).</div>
+      </div>
+    </section>
+
+    <section id="section-sites" hidden>
+      <div class="panel">
+        <h3>Per-site modes</h3>
+        <div id="siteModesList"></div>
+        <div class="add-row">
+          <input id="siteModeInput" type="text" placeholder="example.com" aria-label="Hostname for per-site mode">
+          <button class="btn-ghost" id="siteModeBalancedBtn">Set Balanced</button>
+          <button class="btn-primary" id="siteModeMaxBtn">Set Max Shield</button>
+        </div>
+        <div class="form-error" id="siteModeError" role="alert"></div>
+        <div class="note">Per-site Max applies stricter cosmetic, annoyance, scriptlet and procedural rules on that site, plus a dynamic copy of the Max network rules scoped to it (up to 3 sites while the global default is Balanced). Tracking-parameter removal beyond the Balanced set stays global-Max only. If the global default is Max, a per-site Balanced override cannot subtract global Max network rules; it still relaxes cosmetic and scriptlet strictness there. Paused always wins.</div>
+      </div>
+      <div class="panel panel-spaced">
+        <h3>Paused sites</h3>
+        <div id="pausedList"></div>
+        <div class="add-row">
+          <input id="pauseInput" type="text" placeholder="example.com" aria-label="Hostname to pause">
+          <button class="btn-primary" id="pauseAddBtn">Pause site</button>
+        </div>
+        <div class="form-error" id="pauseError" role="alert"></div>
+        <div class="note">Pausing adds a local allow rule for that hostname and stops cosmetic hiding there. It persists across restarts until you remove it here or resume from the popup. Pausing a site the warning page flagged permanently disables the shield there, including the malicious warning. Only do that for a site you fully trust.</div>
+      </div>
+      <div class="panel panel-spaced">
+        <h3>Session allows from the warning page</h3>
+        <div id="sessionAllowsList"></div>
+        <div class="note">Sites you chose to open anyway from the malicious warning page. Each allow lasts for this browser session only; the warning returns next session. Remove one here to restore the warning immediately.</div>
+      </div>
+    </section>
+
+    <section id="section-rules" hidden>
+      <div class="panel">
+        <h3>Custom hide rules</h3>
+        <div class="stat-note">Rules you created with the element picker or added manually. They apply to the hostname and its subdomains, in Balanced and Max, unless the site is paused.</div>
+        <div id="customRulesList"></div>
+        <div class="add-rule-row">
+          <input id="ruleHostInput" type="text" placeholder="example.com" aria-label="Rule hostname">
+          <input id="ruleSelectorInput" type="text" placeholder=".ad-banner" aria-label="Rule selector">
+          <button class="btn-primary" id="ruleAddBtn">Add rule</button>
+        </div>
+        <div class="form-error" id="ruleError" role="alert"></div>
+        <div class="note">Tip: the element picker in the popup creates rules for you with a preview and undo. Manual selectors are validated before saving.</div>
+      </div>
+    </section>
+
+    <section id="section-settings" hidden>
+      <div class="panel">
+        <h3>Settings</h3>
+        <div class="setting-row">
+          <div><b>Theme</b><div class="stat-note">Dark or Light, one click. Your choice is saved locally.</div></div>
+          <div class="segmented" id="themeSegmented">
+            <button data-theme="dark">Dark</button>
+            <button data-theme="light">Light</button>
+          </div>
+        </div>
+        <div class="setting-row">
+          <div><b>Global default mode</b><div class="stat-note">Balanced or Max Shield for every site without a per-site mode (Sites tab). The popup switch sets the current site only.</div></div>
+          <div class="segmented" id="modeSegmented">
+            <button data-mode="balanced">Balanced</button>
+            <button data-mode="max">Max Shield</button>
+          </div>
+        </div>
+        <div class="setting-row">
+          <div><b>Import and export</b><div class="stat-note">Settings, paused sites and custom rules as one JSON file. Statistics are never exported. Merge keeps your current mode and theme and unions sites and rules; Replace applies the file settings and lists.</div></div>
+          <div class="import-export">
+            <div class="segmented" id="importStrategy">
+              <button data-strategy="merge" class="active">Merge</button>
+              <button data-strategy="replace">Replace</button>
+            </div>
+            <button class="btn-ghost" id="exportBtn">Export JSON</button>
+            <label class="btn-ghost file-label" for="importFile">Import JSON</label>
+            <input id="importFile" type="file" accept="application/json,.json" hidden>
+          </div>
+        </div>
+        <div class="form-error" id="importMessage" role="alert"></div>
+        <div class="setting-row">
+          <div><b>Statistics</b><div class="stat-note">Stored only in this browser profile. No account, no telemetry.</div></div>
+          <button class="btn-ghost" id="resetStatsBtn">Reset stats</button>
+        </div>
+        <div class="setting-row">
+          <div><b>YouTube Shield</b><div class="stat-note">Video ad fields are cleaned from player responses in Balanced and Max, page ad slots are hidden, and enforcement dialogs are hidden without clicking anything. Pausing youtube.com turns it off there. Server-side inserted ads can still appear.</div></div>
+          <span class="chip mit" id="youtubeStatus">On</span>
+        </div>
+        <div class="setting-row">
+          <div><b>Welcome guide</b><div class="stat-note">Modes, per-site Max, Paused and privacy, explained on one page.</div></div>
+          <button class="btn-ghost" id="welcomeBtn">Open welcome guide</button>
+        </div>
+        <div class="setting-row">
+          <div><b>Reset everything</b><div class="stat-note">Mode, per-site modes, paused sites, custom rules and statistics return to defaults. Theme is kept. This cannot be undone; export first if unsure.</div></div>
+          <button class="btn-ghost danger-btn" id="resetAllBtn">Reset everything</button>
+        </div>
+        <div class="form-error" id="resetMessage" role="alert"></div>
+        <div class="note"><b>Known limits:</b> only a curated scriptlet registry runs (bundled code, allowlisted names, no remote scriptlets ever) and very early inline page scripts can run before hooks install; procedural hiding covers :has-text with optional :upward, other procedural forms stay deferred; cookie banners are hidden, never auto-clicked, so some sites may keep asking or limit features until you choose; per-site Max network copies cover up to 3 sites under a Balanced global default; path-specific malicious patterns stay block-only; lists are pinned snapshots with no auto-update; and no blocker stops 100% of ads - first-party and server-side ads can still appear. If a site breaks, switch it to Balanced or Paused in the popup.</div>
+      </div>
+    </section>
+  </section>
+  <footer>SamRev AdBlock Shield 1.0.0 - local-first, no account, no telemetry.</footer>
+</div>
+<script type="module" src="dashboard.js"></script>
+</body>
+</html>

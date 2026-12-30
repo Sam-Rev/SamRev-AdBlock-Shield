@@ -1,0 +1,8 @@
+node_modules/
+*.log
+.DS_Store
+extension/_metadata/
+assets/gif-frames/
+*.crx
+*.pem
+.env*
